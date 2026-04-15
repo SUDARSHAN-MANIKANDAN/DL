@@ -1,0 +1,78 @@
+{
+  "retrieval": [
+    {
+      "model": "M1: TF-IDF + Cosine",
+      "recall@1": 0.5,
+      "recall@3": 0.6,
+      "recall@5": 0.6,
+      "mrr": 0.533,
+      "avg_latency": 0.0028
+    },
+    {
+      "model": "M2: BM25",
+      "recall@1": 0.4,
+      "recall@3": 0.5,
+      "recall@5": 0.5,
+      "mrr": 0.45,
+      "avg_latency": 0.02
+    },
+    {
+      "model": "M3: SBERT + FAISS",
+      "recall@1": 0.5,
+      "recall@3": 0.7,
+      "recall@5": 0.8,
+      "mrr": 0.62,
+      "avg_latency": 0.0174
+    },
+    {
+      "model": "M4: Hybrid SBERT DistilBERT",
+      "recall@1": 0.5,
+      "recall@3": 0.7,
+      "recall@5": 0.7,
+      "mrr": 0.6,
+      "avg_latency": 0.054
+    }
+  ],
+  "intent": [
+    {
+      "model": "M1: Keyword Rules",
+      "accuracy": 0.667,
+      "per_class_acc": {
+        "scheme": 0.67,
+        "grievance": 0.8,
+        "both": 0.0,
+        "general": 1.0
+      }
+    },
+    {
+      "model": "M2: Zero-shot NLI",
+      "accuracy": 0.6,
+      "per_class_acc": {
+        "scheme": 1.0,
+        "grievance": 0.2,
+        "both": 0.5,
+        "general": 0.5
+      }
+    },
+    {
+      "model": "M3: Fine-tuned DistilBERT",
+      "accuracy": 0.933,
+      "per_class_acc": {
+        "scheme": 1.0,
+        "grievance": 0.8,
+        "both": 1.0,
+        "general": 1.0
+      }
+    },
+    {
+      "model": "M4: DistilBERT + Keyword Prior",
+      "accuracy": 0.933,
+      "per_class_acc": {
+        "scheme": 1.0,
+        "grievance": 0.8,
+        "both": 1.0,
+        "general": 1.0
+      }
+    }
+  ]
+}
